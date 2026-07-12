@@ -513,6 +513,10 @@ export interface FeaturedPlaylists {
 }
 
 export interface SimplifiedPlaylist extends PlaylistBase {
+    items: TrackReference | null
+    /**
+     * @deprecated Use `items` instead.
+     */
     tracks: TrackReference | null
 }
 
