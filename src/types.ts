@@ -91,9 +91,9 @@ export interface AccessToken {
     expires?: number;
 }
 
-interface AlbumBase {
+export interface AlbumBase {
     album_type: string
-    available_markets: string[]
+    available_markets?: string[];
     copyrights: Copyright[]
     external_ids: ExternalIds
     external_urls: ExternalUrls
@@ -108,7 +108,7 @@ interface AlbumBase {
     release_date_precision: string
     restrictions?: Restrictions
     total_tracks: number
-    type: string
+    type: "album";
     uri: string
 }
 
@@ -180,7 +180,7 @@ export interface LinkedFrom {
 
 export interface SimplifiedTrack {
     artists: SimplifiedArtist[]
-    available_markets: string[]
+    available_markets?: string[];
     disc_number: number
     duration_ms: number
     episode: boolean;
