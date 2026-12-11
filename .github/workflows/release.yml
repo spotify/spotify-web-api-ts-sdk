@@ -8,7 +8,7 @@ permissions:
   contents: read # for checkout
 
 jobs:
-  release:
+  release:x 
     name: Release
     runs-on: ubuntu-latest
     permissions:
