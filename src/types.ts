@@ -242,7 +242,12 @@ export interface Artists {
 }
 
 export interface FollowedArtists {
-    artists: Page<Artist>
+    artists: Omit<Page<Artist>, "offset" | "previous"> & {
+        cursors: {
+            after: string | null
+            before?: string | null
+        }
+    }
 }
 
 export interface Followers {
